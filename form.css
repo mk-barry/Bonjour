@@ -1,0 +1,65 @@
+fieldset{
+    border: 2px solid black;
+    background-color: oldlace;
+    margin-left: 320px;
+    margin-right: 320px;
+}
+
+#submit{
+    text-align: center;
+    color: darkgreen;
+    margin-left: 240px;
+}
+
+label{
+    display: inline-block;
+    text-align: center;
+    padding-left: 270px;
+}
+
+#nom{
+    margin-left: 260px;
+    width: 170px;
+}
+
+#prenom{
+    margin-left: 260px;
+    width: 170px;
+}
+#mat{
+    margin-left: 260px;
+    width: 170px;
+}
+
+#date{
+    margin-left: 260px;
+    width: 170px;
+}
+
+#lieu{
+    margin-left: 260px;
+    width: 170px;
+}
+
+#filiere{
+    margin-left: 260px;
+    width: 170px;
+}
+
+#mot{
+    margin-left: 260px;
+    width: 170px;
+}
+
+.nb{
+    margin-left: 185px;
+    color: darkgreen;
+}
+
+#photo{
+    margin-left: 260px;
+}
+
+a{
+    text-decoration: none;
+}
